@@ -1,0 +1,3 @@
+note1: 
+learned how to install Jupyter Notebook, which is a tool for writing and running Python code interactively. 
+first explained that Jupyter can be installed in different ways, the easiest one is through Anaconda, which already includes Python and Jupyter.
