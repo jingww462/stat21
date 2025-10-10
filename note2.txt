@@ -1,0 +1,8 @@
+Forking means creating a personal copy of someone else's repository under my own GitHub account. 
+It allows me to freely make changes without affecting the original project.
+
+To fork a repository:
+1. Go to the repository page on GitHub.
+2. Click the “Fork” button in the top-right corner.
+3. GitHub will create a copy under my account.
+4. I can then clone my forked repository to my computer, make edits, commit changes, and push them back to my fork.
